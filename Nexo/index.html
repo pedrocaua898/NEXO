@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEXO | Suas Finanças Conectadas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <main class="app">
+
+
+        <header class="topo">
+
+            <div>
+                <span class="logo">NEXO</span>
+
+                <h1>
+                    Olá, Pedro Cauã 👋
+                </h1>
+            </div>
+
+            <div class="avatar">
+                P
+            </div>
+
+        </header>
+
+        <section
+            id="pagina-inicio"
+            class="pagina ativa"
+        >
+
+
+            <div class="saldo-card">
+
+                <div class="saldo-topo">
+
+                    <span>
+                        Saldo disponível
+                    </span>
+
+                    <button
+                        id="botaoSaldo"
+                        class="olho"
+                    >
+                        ◉
+                    </button>
+
+                </div>
+
+                <h2 id="saldo">
+                    R$ 2.850,00
+                </h2>
+
+                <div class="linha"></div>
+
+                <div class="resumo">
+
+                    <div>
+                        <small>Receitas</small>
+
+                        <strong id="receitas">
+                            R$ 4.200,00
+                        </strong>
+                    </div>
+
+                    <div>
+                        <small>Despesas</small>
+
+                        <strong id="despesas">
+                            R$ 1.350,00
+                        </strong>
+                    </div>
+
+                    <div>
+                        <small>Economia</small>
+
+                        <strong id="economia">
+                            67%
+                        </strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="titulo-secao">
+
+                <div>
+                    <span>PLANEJAMENTO</span>
+                    <h2>Meta do mês</h2>
+                </div>
+
+                <b id="porcentagemMeta">
+                    80%
+                </b>
+
+            </div>
+
+
+            <div class="meta-card">
+
+                <div class="meta-icone">
+                    ↗
+                </div>
+
+                <div class="meta-conteudo">
+
+                    <strong>
+                        Economizar
+                    </strong>
+
+                    <p id="textoMeta">
+                        Faltam R$ 300 para atingir sua meta.
+                    </p>
+
+                    <div class="barra">
+                        <div
+                            id="barraMeta"
+                            class="barra-progresso"
+                        ></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="titulo-secao">
+
+                <div>
+                    <span>SEUS GASTOS</span>
+                    <h2>Por categoria</h2>
+                </div>
+
+                <button
+                    class="link"
+                    data-pagina="pagina-analise"
+                >
+                    Ver análise →
+                </button>
+
+            </div>
+
+
+            <div
+                id="categorias"
+                class="categorias"
+            >
+            </div>
+
+            <div class="insight">
+
+                <div class="insight-icone">
+                    ✦
+                </div>
+
+                <div>
+
+                    <strong>
+                        Insight NEXO
+                    </strong>
+
+                    <p id="insightTexto">
+                        Analisando seus gastos...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section
+            id="pagina-analise"
+            class="pagina"
+        >
+
+            <div class="cabecalho-pagina">
+
+                <span>ANÁLISE</span>
+
+                <h2>
+                    Entenda seu dinheiro
+                </h2>
+
+                <p>
+                    Transformamos seus gastos em informações fáceis de entender.
+                </p>
+
+            </div>
+
+
+            <div class="cards">
+
+                <div class="card-info">
+
+                    <small>
+                        Média diária
+                    </small>
+
+                    <strong id="mediaDiaria">
+                        R$ 45,00
+                    </strong>
+
+                    <span>
+                        gastos por dia
+                    </span>
+
+                </div>
+
+
+                <div class="card-info">
+
+                    <small>
+                        Renda utilizada
+                    </small>
+
+                    <strong id="rendaUtilizada">
+                        32%
+                    </strong>
+
+                    <span>
+                        da sua renda
+                    </span>
+
+                </div>
+
+
+                <div class="card-info grande">
+
+                    <small>
+                        Maior categoria
+                    </small>
+
+                    <strong id="maiorCategoria">
+                        Alimentação
+                    </strong>
+
+                    <span id="valorMaiorCategoria">
+                        R$ 450,00
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="grafico-card">
+
+                <div class="grafico-titulo">
+
+                    <h3>
+                        Gastos por categoria
+                    </h3>
+
+                    <span>
+                        este mês
+                    </span>
+
+                </div>
+
+                <div id="graficoCategorias"></div>
+
+            </div>
+
+
+            <div class="grafico-card">
+
+                <div class="grafico-titulo">
+
+                    <h3>
+                        Gastos recentes
+                    </h3>
+
+                    <span>
+                        últimos dias
+                    </span>
+
+                </div>
+
+                <div
+                    id="graficoDias"
+                    class="grafico-dias"
+                ></div>
+
+            </div>
+
+        </section>
+
+        <section
+            id="pagina-adicionar"
+            class="pagina"
+        >
+
+            <div class="cabecalho-pagina">
+
+                <span>NOVO GASTO</span>
+
+                <h2>
+                    Adicionar gasto
+                </h2>
+
+                <p>
+                    Registre uma despesa para o NEXO analisar.
+                </p>
+
+            </div>
+
+
+            <form
+                id="formularioGasto"
+                class="formulario"
+            >
+
+                <label>
+                    Valor
+
+                    <div class="campo-dinheiro">
+
+                        <span>R$</span>
+
+                        <input
+                            id="valorGasto"
+                            type="number"
+                            step="0.01"
+                            min="0.01"
+                            placeholder="0,00"
+                            required
+                        >
+
+                    </div>
+
+                </label>
+
+
+                <label>
+                    Descrição
+
+                    <input
+                        id="descricaoGasto"
+                        type="text"
+                        placeholder="Ex.: Supermercado"
+                        required
+                    >
+
+                </label>
+
+
+                <label>
+                    Categoria
+
+                    <select id="categoriaGasto">
+
+                        <option>Alimentação</option>
+                        <option>Transporte</option>
+                        <option>Moradia</option>
+                        <option>Lazer</option>
+                        <option>Saúde</option>
+                        <option>Educação</option>
+                        <option>Outros</option>
+
+                    </select>
+
+                </label>
+
+
+                <label>
+                    Forma de pagamento
+
+                    <select id="pagamentoGasto">
+
+                        <option>Pix</option>
+                        <option>Cartão</option>
+                        <option>Débito</option>
+                        <option>Dinheiro</option>
+
+                    </select>
+
+                </label>
+
+
+                <label>
+                    Data
+
+                    <input
+                        id="dataGasto"
+                        type="date"
+                        required
+                    >
+
+                </label>
+
+
+                <button
+                    class="botao-principal"
+                    type="submit"
+                >
+                    Salvar gasto
+                </button>
+
+            </form>
+
+        </section>
+
+        <section
+            id="pagina-historico"
+            class="pagina"
+        >
+
+            <div class="cabecalho-pagina">
+
+                <span>HISTÓRICO</span>
+
+                <h2>
+                    Seus gastos
+                </h2>
+
+                <p id="quantidadeGastos">
+                    0 registros encontrados.
+                </p>
+
+            </div>
+
+
+            <div
+                id="listaGastos"
+                class="lista-gastos"
+            ></div>
+
+        </section>
+
+        <section
+            id="pagina-previsao"
+            class="pagina"
+        >
+
+            <div class="cabecalho-pagina">
+
+                <span>PREVISÃO</span>
+
+                <h2>
+                    Olhe para frente
+                </h2>
+
+                <p>
+                    Veja as possíveis consequências do seu ritmo atual.
+                </p>
+
+            </div>
+
+
+            <div class="previsao-card">
+
+                <span>
+                    Saldo estimado no fim do mês
+                </span>
+
+                <strong id="saldoPrevisto">
+                    R$ 0,00
+                </strong>
+
+                <p id="textoPrevisao">
+                    Calculando...
+                </p>
+
+            </div>
+
+
+            <div class="cards">
+
+                <div class="card-info">
+
+                    <small>
+                        Média diária
+                    </small>
+
+                    <strong id="previsaoMedia">
+                        R$ 0,00
+                    </strong>
+
+                    <span>
+                        ritmo atual
+                    </span>
+
+                </div>
+
+
+                <div class="card-info">
+
+                    <small>
+                        Dias restantes
+                    </small>
+
+                    <strong id="diasRestantes">
+                        0
+                    </strong>
+
+                    <span>
+                        neste mês
+                    </span>
+
+                </div>
+
+
+                <div class="card-info grande">
+
+                    <small>
+                        Gasto projetado
+                    </small>
+
+                    <strong id="gastoProjetado">
+                        R$ 0,00
+                    </strong>
+
+                    <span>
+                        até o fim do mês
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="grafico-card">
+
+                <div class="grafico-titulo">
+
+                    <h3>
+                        Projeção
+                    </h3>
+
+                    <span>
+                        ritmo atual
+                    </span>
+
+                </div>
+
+                <div
+                    id="graficoPrevisao"
+                    class="grafico-previsao"
+                ></div>
+
+            </div>
+
+        </section>
+
+        <nav class="navegacao">
+
+            <button
+                class="nav-item ativo"
+                data-pagina="pagina-inicio"
+            >
+                <span>⌂</span>
+                <small>Início</small>
+            </button>
+
+
+            <button
+                class="nav-item"
+                data-pagina="pagina-analise"
+            >
+                <span>◔</span>
+                <small>Análise</small>
+            </button>
+
+
+            <button
+                class="botao-mais"
+                data-pagina="pagina-adicionar"
+            >
+                +
+            </button>
+
+
+            <button
+                class="nav-item"
+                data-pagina="pagina-historico"
+            >
+                <span>▤</span>
+                <small>Histórico</small>
+            </button>
+
+
+            <button
+                class="nav-item"
+                data-pagina="pagina-previsao"
+            >
+                <span>⌁</span>
+                <small>Previsão</small>
+            </button>
+
+        </nav>
+
+
+        <div
+            id="notificacao"
+            class="notificacao"
+        >
+            Gasto adicionado ao NEXO ✓
+        </div>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

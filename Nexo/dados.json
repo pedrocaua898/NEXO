@@ -1,0 +1,50 @@
+{
+    "app": "NEXO",
+    "slogan": "Transformando gastos em decisões inteligentes",
+
+    "usuario": {
+        "nome": "Pedro Cauã"
+    },
+
+    "renda": 4200,
+
+    "meta": 1500,
+
+    "gastos": [
+        {
+            "descricao": "Supermercado",
+            "categoria": "Alimentação",
+            "valor": 185.90,
+            "pagamento": "Pix",
+            "data": "2026-08-25"
+        },
+        {
+            "descricao": "Uber",
+            "categoria": "Transporte",
+            "valor": 32.50,
+            "pagamento": "Cartão",
+            "data": "2026-08-24"
+        },
+        {
+            "descricao": "Cinema",
+            "categoria": "Lazer",
+            "valor": 48.00,
+            "pagamento": "Pix",
+            "data": "2026-08-22"
+        },
+        {
+            "descricao": "Farmácia",
+            "categoria": "Saúde",
+            "valor": 76.40,
+            "pagamento": "Débito",
+            "data": "2026-08-20"
+        },
+        {
+            "descricao": "Internet",
+            "categoria": "Moradia",
+            "valor": 99.90,
+            "pagamento": "Cartão",
+            "data": "2026-08-18"
+        }
+    ]
+}
